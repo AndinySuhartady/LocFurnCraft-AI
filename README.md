@@ -3,6 +3,11 @@
 
 Platform berbasis AI untuk membantu UMKM mebel mengelola stok bahan baku dan membuat konten promosi secara otomatis.
 
+##Demo Prototype
+
+Website:
+https://andinykhaeranys.wixsite.com/locfurncraft-ai-1
+
 ## Fitur
 
 - Smart Inventory Dashboard
